@@ -30,7 +30,7 @@ The analysis addressed four core strategic pillars:
 ### 2. Pricing Sensitivity Model
 *Using historical sales data, I calculated the base daily demand and applied elasticity factors. The chart below demonstrates the optimal price point for "Peanut Butter Crunch" where profit decouples from revenue.*
 
-![Sensitivity Analysis](image_path_here.png)
+![Sensitivity Analysis](price_sensitive.jpg)
 *(Note: Upload your Price/Revenue/Profit chart here)*
 
 ### 3. Optimization Results
