@@ -31,7 +31,6 @@ The analysis addressed four core strategic pillars:
 *Using historical sales data, I calculated the base daily demand and applied elasticity factors. The chart below demonstrates the optimal price point for "Peanut Butter Crunch" where profit decouples from revenue.*
 
 ![Sensitivity Analysis](price_sensitive.jpg)
-*(Note: Upload your Price/Revenue/Profit chart here)*
 
 ### 3. Optimization Results
 Using Solver, I identified that the current pricing strategy was suboptimal. Adjusting prices based on elasticity yielded significant profit increases:
@@ -46,6 +45,3 @@ Using Solver, I identified that the current pricing strategy was suboptimal. Adj
 ## 📂 Project Structure
 * `Sales_Data_Analysis.xlsx`: The comprehensive workbook containing raw data, pivot tables, Solver models, and dashboard views.
 * `Solution_Report.pdf`: A detailed breakdown of the business questions and analytical methodology.
-
----
-*Disclaimer: This project was conducted using simulated business data for educational purposes.*
